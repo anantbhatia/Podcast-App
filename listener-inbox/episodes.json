@@ -1,5 +1,344 @@
 [
   {
+    "episode": 7,
+    "slug": "ep07",
+    "title": "Who Gets Labelled AI?",
+    "date": "2026-12-07",
+    "durationSec": 1298,
+    "description": "A newspaper bans a Photoshop version and a music service deletes millions of songs: who decides what counts as AI? Plus Black Friday's bot shoppers and Knuth's paused checks.",
+    "summary": [
+      "Why The New York Times told photographers to skip the newest Photoshop, and who decides what counts as AI.",
+      "What nine AI shoppers did with a fake five-star deal, and why they asked about slippers.",
+      "Who gets to ask \"are you sure?\" when your AI agent sends email from your Gmail.",
+      "Why Donald Knuth paused his error reports, and why his famous checks get framed, not cashed."
+    ],
+    "sources": [
+      {
+        "story": "Who gets labelled AI",
+        "refs": [
+          {
+            "title": "The New York Times warns photographers not to update Photoshop over AI features",
+            "outlet": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
+          },
+          {
+            "title": "Tidal will start banning AI-generated music next month",
+            "outlet": "The Verge",
+            "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban"
+          },
+          {
+            "title": "Tidal Bans AI-Generated Music",
+            "outlet": "Variety",
+            "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/"
+          },
+          {
+            "title": "Tidal Bans AI-Generated Music",
+            "outlet": "Stereogum",
+            "url": "https://stereogum.com/2521184/tidal-bans-ai-generated-music/news"
+          },
+          {
+            "title": "C2PA | Verifying Media Content Sources",
+            "outlet": "C2PA",
+            "url": "https://c2pa.org/"
+          },
+          {
+            "title": "C2PA FAQ",
+            "outlet": "C2PA",
+            "url": "https://c2pa.org/faqs/"
+          },
+          {
+            "title": "Generative AI content transparency",
+            "outlet": "Adobe Experience League",
+            "url": "https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/overview/content-transparency"
+          },
+          {
+            "title": "Assessing AI-generated music detection in real-world broadcast monitoring",
+            "outlet": "arXiv, ISMIR 2026",
+            "url": "https://arxiv.org/abs/2608.07359"
+          },
+          {
+            "title": "Distinguishing AI-Generated Music from Edited Audio as a Hard-Negative Robustness Task",
+            "outlet": "arXiv, RobustifAI 2026 Workshop @IJCAI-ECAI 2026",
+            "url": "https://arxiv.org/abs/2608.14916"
+          },
+          {
+            "title": "World Press Photo",
+            "outlet": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/World_Press_Photo"
+          },
+          {
+            "title": "Spotify",
+            "outlet": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Spotify"
+          },
+          {
+            "title": "Article 50: Transparency obligations for providers and deployers of certain AI systems",
+            "outlet": "AI Act Service Desk (European Commission)",
+            "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+          },
+          {
+            "title": "Article 111: AI systems already placed on the market",
+            "outlet": "AI Act Service Desk (European Commission)",
+            "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-111"
+          },
+          {
+            "title": "Graduated neutral-density filter",
+            "outlet": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Graduated_neutral-density_filter"
+          },
+          {
+            "title": "Adobe Photoshop gets new AI smarts with neural filters, sky replacement and more",
+            "outlet": "TechCrunch",
+            "url": "https://techcrunch.com/2020/10/20/adobe-photoshop-gets-new-ai-smarts-with-neural-filters-sky-replacement-and-more/"
+          },
+          {
+            "title": "Use Auto Tone, Auto Contrast, and Auto Color",
+            "outlet": "Adobe Help Center",
+            "url": "https://helpx.adobe.com/photoshop/using/making-quick-tonal-adjustments.html"
+          },
+          {
+            "title": "Digital Source Type (IPTC NewsCodes controlled vocabulary)",
+            "outlet": "IPTC",
+            "url": "https://cv.iptc.org/newscodes/digitalsourcetype/"
+          },
+          {
+            "title": "C2PA Technical Specification 2.2",
+            "outlet": "C2PA",
+            "url": "https://c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification.html"
+          },
+          {
+            "title": "Business Outcomes Are Just the Beginning, According to IAB Digital Video Ad Spend & Strategy Full Report",
+            "outlet": "IAB",
+            "url": "https://www.iab.com/news/business-outcomes-are-just-the-beginning"
+          },
+          {
+            "title": "Beyond the Hype: AI for Influencer Marketing",
+            "outlet": "Kolsquare",
+            "url": "https://www.kolsquare.com/en/free-ressources/beyond-the-hype-ai-influencer-marketing"
+          },
+          {
+            "title": "Terms of Service",
+            "outlet": "OnlyFans",
+            "url": "https://onlyfans.com/terms"
+          }
+        ]
+      },
+      {
+        "story": "Black Friday's bot shoppers",
+        "refs": [
+          {
+            "title": "Record 219.7 million consumers shop over Thanksgiving holiday weekend",
+            "outlet": "National Retail Federation",
+            "url": "https://nrf.com/media-center/press-releases/record-219-7-million-consumers-shop-over-thanksgiving-holiday-weekend"
+          },
+          {
+            "title": "What's closed on Thanksgiving and when stores reopen on Black Friday",
+            "outlet": "AP (via WFSB)",
+            "url": "https://www.wfsb.com/2026/11/26/whats-closed-thanksgiving-when-stores-reopen-black-friday/"
+          },
+          {
+            "title": "Black Friday's new playbook: Early deals, essentials in carts and AI nudging clicks",
+            "outlet": "AP (via NY1)",
+            "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/27/black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks"
+          },
+          {
+            "title": "Sensormatic Solutions ShopperTrak Analytics Data Indicates Intentional Shopping Shaped Black Friday 2026 in the U.S.",
+            "outlet": "Sensormatic Solutions (Business Wire, via Finviz)",
+            "url": "https://finviz.com/news/427657/sensormatic-solutions-shoppertrak-analytics-data-indicates-intentional-shopping-shaped-black-friday-2026-in-the-us"
+          },
+          {
+            "title": "183 Million Consumers Expected to Shop During Thanksgiving Weekend",
+            "outlet": "NRF",
+            "url": "https://nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend"
+          },
+          {
+            "title": "Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY",
+            "outlet": "Adobe",
+            "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
+          },
+          {
+            "title": "Adobe Black Friday Data Shows Chatbot Shoppers Outbuy Everyone Else",
+            "outlet": "CMSWire",
+            "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"
+          },
+          {
+            "title": "Agentic BFCM 2026: AI Agents on Black Friday, Live",
+            "outlet": "Forter",
+            "url": "https://ai.forter.com/agentic-bfcm"
+          },
+          {
+            "title": "Shopify Says AI Shopping Agents Are Selling 3.3x More Than Last Black Friday",
+            "outlet": "24/7 Wall St",
+            "url": "https://247wallst.com/investing/2026/11/28/shopify-says-ai-shopping-agents-are-selling-3-3x-more-than-last-black-friday/"
+          },
+          {
+            "title": "AI Shoppers Bought an Obviously Fake Deal 37% of the Time",
+            "outlet": "No Hacks",
+            "url": "https://nohacks.co/blog/ai-shoppers-bought-an-obviously-fake-deal"
+          },
+          {
+            "title": "Would You Let an AI Do Your Christmas Shopping?",
+            "outlet": "No Hacks",
+            "url": "https://nohacks.co/research/christmas"
+          },
+          {
+            "title": "A Framework for Studying AI Agent Behavior: Evidence from Consumer Choice Experiments",
+            "outlet": "arXiv, ICLR 2026",
+            "url": "https://arxiv.org/abs/2509.25609"
+          },
+          {
+            "title": "Piggly Wiggly",
+            "outlet": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Piggly_Wiggly"
+          },
+          {
+            "title": "PayPal Excludes AI Agent Virtual Card Payments From Seller Protection Before Black Friday",
+            "outlet": "TechTimes",
+            "url": "https://www.techtimes.com/articles/331383/20261123/paypal-excludes-ai-agent-virtual-card-payments-seller-protection-before-black-friday.htm"
+          }
+        ]
+      },
+      {
+        "story": "The rules platforms write for agents",
+        "refs": [
+          {
+            "title": "Handle user approvals with form elicitation",
+            "outlet": "Google for Developers",
+            "url": "https://developers.google.com/workspace/guides/mcp-elicitation"
+          },
+          {
+            "title": "All Google Workspace MCP server tools",
+            "outlet": "Google for Developers",
+            "url": "https://developers.google.com/workspace/guides/mcp-server-tools"
+          },
+          {
+            "title": "Usage tiers and quotas for Google Workspace APIs and MCP servers",
+            "outlet": "Google for Developers",
+            "url": "https://developers.google.com/workspace/guides/quota-usage-tiers"
+          },
+          {
+            "title": "Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies",
+            "outlet": "Google Workspace Updates",
+            "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+          },
+          {
+            "title": "Google expanding SMS verification to reduce Account suspensions",
+            "outlet": "9to5Google",
+            "url": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/"
+          },
+          {
+            "title": "Google Is Expanding SMS Verification To Prevent Automated Account Bans",
+            "outlet": "Engadget",
+            "url": "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/"
+          },
+          {
+            "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+            "outlet": "The Verge",
+            "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+          },
+          {
+            "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+            "outlet": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+          },
+          {
+            "title": "AWS Quick now includes Quick Docs (Preview)",
+            "outlet": "AWS",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/"
+          },
+          {
+            "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, PayPal and Amazon Pay",
+            "outlet": "AWS",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/"
+          }
+        ]
+      },
+      {
+        "story": "Knuth pauses error reports",
+        "refs": [
+          {
+            "title": "Knuth: Moratorium",
+            "outlet": "Donald Knuth, Stanford",
+            "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"
+          },
+          {
+            "title": "The Art of Computer Programming (TAOCP)",
+            "outlet": "Donald Knuth, Stanford",
+            "url": "https://www-cs-faculty.stanford.edu/~knuth/taocp.html"
+          },
+          {
+            "title": "Knuth: Frequently Asked Questions",
+            "outlet": "Donald Knuth, Stanford",
+            "url": "https://www-cs-faculty.stanford.edu/~knuth/faq.html"
+          },
+          {
+            "title": "Knuth versus Email",
+            "outlet": "Donald Knuth, Stanford",
+            "url": "https://www-cs-faculty.stanford.edu/~knuth/email.html"
+          },
+          {
+            "title": "Claude's Cycles",
+            "outlet": "Donald Knuth, Stanford",
+            "url": "https://cs.stanford.edu/~knuth/papers/claude-cycles.pdf"
+          },
+          {
+            "title": "Donald Knuth",
+            "outlet": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Donald_Knuth"
+          },
+          {
+            "title": "The Art of Computer Programming",
+            "outlet": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming"
+          },
+          {
+            "title": "TeX",
+            "outlet": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/TeX"
+          },
+          {
+            "title": "Hacker News comment 50683702",
+            "outlet": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50683702"
+          },
+          {
+            "title": "The end of the curl bug-bounty",
+            "outlet": "daniel.haxx.se",
+            "url": "https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/"
+          },
+          {
+            "title": "Reports · Knuth Errata Commons",
+            "outlet": "Knuth Errata Commons",
+            "url": "https://knuth-errata.exe.xyz/"
+          },
+          {
+            "title": "Financial Fiasco (news, 2008)",
+            "outlet": "Donald Knuth, Stanford",
+            "url": "https://www-cs-faculty.stanford.edu/~knuth/news08.html"
+          },
+          {
+            "title": "The Bank of San Serriffe",
+            "outlet": "Donald Knuth, Stanford",
+            "url": "https://www-cs-faculty.stanford.edu/~knuth/boss.html"
+          },
+          {
+            "title": "History of TeX",
+            "outlet": "TeX Users Group",
+            "url": "https://www.tug.org/whatis.html"
+          },
+          {
+            "title": "Knuth reward check",
+            "outlet": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Knuth_reward_check"
+          }
+        ]
+      }
+    ],
+    "audio": "ep07.mp3",
+    "bytes": 15582767,
+    "publishedAt": "2026-12-07T17:16:45.098Z"
+  },
+  {
     "episode": 6,
     "slug": "ep06",
     "title": "Your next Boss could be a Software!",
